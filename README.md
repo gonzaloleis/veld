@@ -23,8 +23,8 @@
 ---
 
 <p align="center">
-  <a href="docs/media/veld-demo.mp4"><img src="docs/media/teaser.gif" alt="Veld demo" width="85%"></a><br>
-  <sub><a href="docs/media/veld-demo.mp4">▶ Watch the full 66-second demo</a></sub>
+  <a href="https://youtu.be/h44tuLqmMTo"><img src="docs/media/teaser.gif" alt="Veld demo" width="85%"></a><br>
+  <sub><a href="https://youtu.be/h44tuLqmMTo">▶ Watch the 1-minute demo on YouTube</a></sub>
 </p>
 
 ## Results
